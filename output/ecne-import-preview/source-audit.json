@@ -1,0 +1,282 @@
+{
+  "created_for": "ECNE Lumora",
+  "local_sources": {
+    "ebook_links_pdf": {
+      "path": "source://downloads/EbooksMegaBundle.pdf",
+      "size_bytes": 53200,
+      "size_mb": 0.05
+    },
+    "standalone_epub": {
+      "path": "source://downloads/2-B-R-O-2-B.epub",
+      "size_bytes": 181929,
+      "size_mb": 0.17
+    },
+    "epub_zip": {
+      "path": "source://downloads/FE - EPUB.zip",
+      "size_bytes": 464174443,
+      "size_mb": 442.67
+    },
+    "pdf_zip": {
+      "path": "source://downloads/All Books.zip",
+      "size_bytes": 1647579931,
+      "size_mb": 1571.25
+    },
+    "audio_links_pdf": {
+      "path": "source://downloads/1000_audio.pdf",
+      "size_bytes": 46623,
+      "size_mb": 0.04
+    },
+    "project_gutenberg_top_150_csv": {
+      "path": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+      "size_bytes": 55081,
+      "size_kb": 53.8,
+      "rows": 150
+    }
+  },
+  "cloud_links": [
+    {
+      "source_pdf": "EbooksMegaBundle.pdf",
+      "page": 1,
+      "kind": "text",
+      "url": "https://drive.google.com/drive/folders/1GnFXq4eh4JQOTXMGvVSFrQNE6FsF3hDv",
+      "host": "drive.google.com"
+    },
+    {
+      "source_pdf": "EbooksMegaBundle.pdf",
+      "page": 1,
+      "kind": "text",
+      "url": "https://drive.google.com/drive/folders/1IrjSX15eC-hB3ob8RrYHLpw2DUTsCpki",
+      "host": "drive.google.com"
+    },
+    {
+      "source_pdf": "EbooksMegaBundle.pdf",
+      "page": 1,
+      "kind": "text",
+      "url": "https://drive.google.com/drive/folders/1wxzAUlhrJCBymlIFXwPOltSNlvkvQaHf?usp=sharing",
+      "host": "drive.google.com"
+    },
+    {
+      "source_pdf": "EbooksMegaBundle.pdf",
+      "page": 1,
+      "kind": "text",
+      "url": "https://pixeldrain.com/u/NTzRGqB6",
+      "host": "pixeldrain.com"
+    },
+    {
+      "source_pdf": "EbooksMegaBundle.pdf",
+      "page": 1,
+      "kind": "text",
+      "url": "https://drive.google.com/drive/folders/1m463sDJ4XXrQlRJBFFBWeUp6KVaBZo3B?usp=sharing",
+      "host": "drive.google.com"
+    },
+    {
+      "source_pdf": "EbooksMegaBundle.pdf",
+      "page": 1,
+      "kind": "text",
+      "url": "https://mega.nz/folder/yvoQTKCL#cHzM6YY3JU3b65OzxecnmA",
+      "host": "mega.nz"
+    },
+    {
+      "source_pdf": "1000_audio.pdf",
+      "page": 1,
+      "kind": "text",
+      "url": "https://drive.google.com/drive/folders/1wJFNSK4pUkxI7mLdZGkDLmPFbAd3lxPf?usp=sharing",
+      "host": "drive.google.com"
+    }
+  ],
+  "pdf_link_audit": {
+    "EbooksMegaBundle.pdf": {
+      "file": "source://downloads/EbooksMegaBundle.pdf",
+      "pages": 1,
+      "links": [
+        {
+          "page": 1,
+          "kind": "text",
+          "url": "https://drive.google.com/drive/folders/1GnFXq4eh4JQOTXMGvVSFrQNE6FsF3hDv",
+          "host": "drive.google.com"
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "url": "https://drive.google.com/drive/folders/1IrjSX15eC-hB3ob8RrYHLpw2DUTsCpki",
+          "host": "drive.google.com"
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "url": "https://drive.google.com/drive/folders/1wxzAUlhrJCBymlIFXwPOltSNlvkvQaHf?usp=sharing",
+          "host": "drive.google.com"
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "url": "https://pixeldrain.com/u/NTzRGqB6",
+          "host": "pixeldrain.com"
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "url": "https://drive.google.com/drive/folders/1m463sDJ4XXrQlRJBFFBWeUp6KVaBZo3B?usp=sharing",
+          "host": "drive.google.com"
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "url": "https://mega.nz/folder/yvoQTKCL#cHzM6YY3JU3b65OzxecnmA",
+          "host": "mega.nz"
+        }
+      ],
+      "domains": {
+        "drive.google.com": 4,
+        "pixeldrain.com": 1,
+        "mega.nz": 1
+      },
+      "text_sample": "Thank you for shopping with us! We hope you love your purchase and can't wait to see how you style it\" Here is Ebooks Mega Bundle Included All Neiche ebooks https://drive.google.com/drive/folders/1GnFXq4eh4JQOTXMGvVSFrQNE6FsF3hDv https://drive.google.com/drive/folders/1IrjSX15eC-hB3ob8RrYHLpw2DUTsCpki https://drive.google.com/drive/folders/1wxzAUlhrJCBymlIFXwPOltSNlvkvQaHf?usp=sharing https://pixeldrain.com/u/NTzRGqB6 https://drive.google.com/drive/folders/1m463sDJ4XXrQlRJBFFBWeUp6KVaBZo3B?usp=sharing https://mega.nz/folder/yvoQTKCL#cHzM6YY3JU3b65OzxecnmA \"We value your opinion! Please share your thoughts on your recent purchase and help us improve our products and services.\" \ud83d\ude0a Important: Please use WinRAR (free software) to open your downloaded \ufb01les. Other unzip programs may ask for a password, but our \ufb01les do not have any password. Thank you!"
+    },
+    "1000_audio.pdf": {
+      "file": "source://downloads/1000_audio.pdf",
+      "pages": 1,
+      "links": [
+        {
+          "page": 1,
+          "kind": "text",
+          "url": "https://drive.google.com/drive/folders/1wJFNSK4pUkxI7mLdZGkDLmPFbAd3lxPf?usp=sharing",
+          "host": "drive.google.com"
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "url": "https://mega.nz/folder/yvoQTKCL#cHzM6YY3JU3b65OzxecnmA",
+          "host": "mega.nz"
+        }
+      ],
+      "domains": {
+        "drive.google.com": 1,
+        "mega.nz": 1
+      },
+      "text_sample": "1000 popular audio books https://drive.google.com/drive/folders/1wJFNSK4pUkxI7mLdZGkDLmPFbAd3lxPf?usp=sharing Link 2 https://mega.nz/folder/yvoQTKCL#cHzM6YY3JU3b65OzxecnmA Thank you so much for your purchase! \ud83d\ude0a I truly appreciate your support. If you face any issue with the product, feel free to contact me anytime\u2014I\u2019m always here to help. Your feedback means a lot! \u2b50"
+    }
+  },
+  "local_catalog_counts": {
+    "epub": 1001,
+    "pdf": 223,
+    "txt": 1,
+    "djvu": 2,
+    "epub3": 150
+  },
+  "total_catalog_items": 1377,
+  "project_gutenberg_top_150": {
+    "rows": 150,
+    "duplicate_title_matches_in_existing_local_catalog": 63,
+    "first_10": [
+      {
+        "rank": 1,
+        "title": "Pride and Prejudice",
+        "authors": [
+          "Austen, Jane, 1775-1817"
+        ],
+        "pg_ebook_id": "1342",
+        "preferred_import_url": "https://www.gutenberg.org/ebooks/1342.epub3.images",
+        "duplicate_title_in_local_sources": true
+      },
+      {
+        "rank": 2,
+        "title": "Moby-Dick; or, The Whale",
+        "authors": [
+          "Melville, Herman, 1819-1891"
+        ],
+        "pg_ebook_id": "15",
+        "preferred_import_url": "https://www.gutenberg.org/ebooks/15.epub3.images",
+        "duplicate_title_in_local_sources": false
+      },
+      {
+        "rank": 3,
+        "title": "Romeo and Juliet",
+        "authors": [
+          "Shakespeare, William, 1564-1616"
+        ],
+        "pg_ebook_id": "1112",
+        "preferred_import_url": "https://www.gutenberg.org/ebooks/1112.epub3.images",
+        "duplicate_title_in_local_sources": false
+      },
+      {
+        "rank": 4,
+        "title": "Crime and Punishment",
+        "authors": [
+          "Dostoyevsky, Fyodor, 1821-1881",
+          "Garnett, Constance, 1861-1946 [Translator]"
+        ],
+        "pg_ebook_id": "2554",
+        "preferred_import_url": "https://www.gutenberg.org/ebooks/2554.epub3.images",
+        "duplicate_title_in_local_sources": false
+      },
+      {
+        "rank": 5,
+        "title": "Alice's Adventures in Wonderland",
+        "authors": [
+          "Carroll, Lewis, 1832-1898"
+        ],
+        "pg_ebook_id": "11",
+        "preferred_import_url": "https://www.gutenberg.org/ebooks/11.epub3.images",
+        "duplicate_title_in_local_sources": false
+      },
+      {
+        "rank": 6,
+        "title": "The Count of Monte Cristo",
+        "authors": [
+          "Dumas, Alexandre, 1802-1870",
+          "Maquet, Auguste, 1813-1888"
+        ],
+        "pg_ebook_id": "1184",
+        "preferred_import_url": "https://www.gutenberg.org/ebooks/1184.epub3.images",
+        "duplicate_title_in_local_sources": false
+      },
+      {
+        "rank": 7,
+        "title": "Frankenstein; or, the modern prometheus",
+        "authors": [
+          "Shelley, Mary Wollstonecraft, 1797-1851"
+        ],
+        "pg_ebook_id": "84",
+        "preferred_import_url": "https://www.gutenberg.org/ebooks/84.epub3.images",
+        "duplicate_title_in_local_sources": true
+      },
+      {
+        "rank": 8,
+        "title": "The Adventures of Sherlock Holmes",
+        "authors": [
+          "Doyle, Arthur Conan, 1859-1930"
+        ],
+        "pg_ebook_id": "1661",
+        "preferred_import_url": "https://www.gutenberg.org/ebooks/1661.epub3.images",
+        "duplicate_title_in_local_sources": true
+      },
+      {
+        "rank": 9,
+        "title": "Jane Eyre: An Autobiography",
+        "authors": [
+          "Bront\u00eb, Charlotte, 1816-1855",
+          "Townsend, F. H. (Frederick Henry), 1868-1920 [Illustrator]"
+        ],
+        "pg_ebook_id": "1260",
+        "preferred_import_url": "https://www.gutenberg.org/ebooks/1260.epub3.images",
+        "duplicate_title_in_local_sources": true
+      },
+      {
+        "rank": 10,
+        "title": "Middlemarch",
+        "authors": [
+          "Eliot, George, 1819-1880"
+        ],
+        "pg_ebook_id": "145",
+        "preferred_import_url": "https://www.gutenberg.org/ebooks/145.epub3.images",
+        "duplicate_title_in_local_sources": true
+      }
+    ],
+    "library_badge": "Gutenberg Top 150",
+    "collection_tag": "project-gutenberg-top-150"
+  },
+  "special_library_marks": {
+    "project_gutenberg_top_150": 150
+  }
+}

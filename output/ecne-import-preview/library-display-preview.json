@@ -1,0 +1,1856 @@
+{
+  "brand": "ECNE Lumora",
+  "collection": {
+    "slug": "project-gutenberg-top-150",
+    "label": "Gutenberg Top 150",
+    "badge_style": "heritage-gold",
+    "count": 150
+  },
+  "cards": [
+    {
+      "slug": "pg-1342-pride-and-prejudice",
+      "title": "Pride and Prejudice",
+      "authors": [
+        "Austen, Jane, 1775-1817"
+      ],
+      "rank": 1,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1342.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1342-pride-and-prejudice/ebook.epub"
+    },
+    {
+      "slug": "pg-15-moby-dick-or-the-whale",
+      "title": "Moby-Dick; or, The Whale",
+      "authors": [
+        "Melville, Herman, 1819-1891"
+      ],
+      "rank": 2,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/15.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-15-moby-dick-or-the-whale/ebook.epub"
+    },
+    {
+      "slug": "pg-1112-romeo-and-juliet",
+      "title": "Romeo and Juliet",
+      "authors": [
+        "Shakespeare, William, 1564-1616"
+      ],
+      "rank": 3,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1112.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1112-romeo-and-juliet/ebook.epub"
+    },
+    {
+      "slug": "pg-2554-crime-and-punishment",
+      "title": "Crime and Punishment",
+      "authors": [
+        "Dostoyevsky, Fyodor, 1821-1881",
+        "Garnett, Constance, 1861-1946 [Translator]"
+      ],
+      "rank": 4,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2554.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2554-crime-and-punishment/ebook.epub"
+    },
+    {
+      "slug": "pg-11-alice-s-adventures-in-wonderland",
+      "title": "Alice's Adventures in Wonderland",
+      "authors": [
+        "Carroll, Lewis, 1832-1898"
+      ],
+      "rank": 5,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/11.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-11-alice-s-adventures-in-wonderland/ebook.epub"
+    },
+    {
+      "slug": "pg-1184-the-count-of-monte-cristo",
+      "title": "The Count of Monte Cristo",
+      "authors": [
+        "Dumas, Alexandre, 1802-1870",
+        "Maquet, Auguste, 1813-1888"
+      ],
+      "rank": 6,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1184.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1184-the-count-of-monte-cristo/ebook.epub"
+    },
+    {
+      "slug": "pg-84-frankenstein-or-the-modern-prometheus",
+      "title": "Frankenstein; or, the modern prometheus",
+      "authors": [
+        "Shelley, Mary Wollstonecraft, 1797-1851"
+      ],
+      "rank": 7,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/84.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-84-frankenstein-or-the-modern-prometheus/ebook.epub"
+    },
+    {
+      "slug": "pg-1661-the-adventures-of-sherlock-holmes",
+      "title": "The Adventures of Sherlock Holmes",
+      "authors": [
+        "Doyle, Arthur Conan, 1859-1930"
+      ],
+      "rank": 8,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1661.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1661-the-adventures-of-sherlock-holmes/ebook.epub"
+    },
+    {
+      "slug": "pg-1260-jane-eyre-an-autobiography",
+      "title": "Jane Eyre: An Autobiography",
+      "authors": [
+        "Bront\u00eb, Charlotte, 1816-1855",
+        "Townsend, F. H. (Frederick Henry), 1868-1920 [Illustrator]"
+      ],
+      "rank": 9,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1260.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1260-jane-eyre-an-autobiography/ebook.epub"
+    },
+    {
+      "slug": "pg-145-middlemarch",
+      "title": "Middlemarch",
+      "authors": [
+        "Eliot, George, 1819-1880"
+      ],
+      "rank": 10,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/145.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-145-middlemarch/ebook.epub"
+    },
+    {
+      "slug": "pg-345-dracula",
+      "title": "Dracula",
+      "authors": [
+        "Stoker, Bram, 1847-1912"
+      ],
+      "rank": 11,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/345.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-345-dracula/ebook.epub"
+    },
+    {
+      "slug": "pg-174-the-picture-of-dorian-gray",
+      "title": "The Picture of Dorian Gray",
+      "authors": [
+        "Wilde, Oscar, 1854-1900"
+      ],
+      "rank": 12,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/174.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-174-the-picture-of-dorian-gray/ebook.epub"
+    },
+    {
+      "slug": "pg-64317-the-great-gatsby",
+      "title": "The Great Gatsby",
+      "authors": [
+        "Fitzgerald, F. Scott (Francis Scott), 1896-1940"
+      ],
+      "rank": 13,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/64317.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-64317-the-great-gatsby/ebook.epub"
+    },
+    {
+      "slug": "pg-98-a-tale-of-two-cities",
+      "title": "A Tale of Two Cities",
+      "authors": [
+        "Dickens, Charles, 1812-1870"
+      ],
+      "rank": 14,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/98.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-98-a-tale-of-two-cities/ebook.epub"
+    },
+    {
+      "slug": "pg-113-the-secret-garden",
+      "title": "The Secret Garden",
+      "authors": [
+        "Burnett, Frances Hodgson, 1849-1924"
+      ],
+      "rank": 15,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/113.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-113-the-secret-garden/ebook.epub"
+    },
+    {
+      "slug": "pg-3160-the-odyssey",
+      "title": "The Odyssey",
+      "authors": [
+        "Homer, 751? BCE-651? BCE",
+        "Pope, Alexander, 1688-1744 [Translator]"
+      ],
+      "rank": 16,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/3160.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-3160-the-odyssey/ebook.epub"
+    },
+    {
+      "slug": "pg-2199-the-iliad",
+      "title": "The Iliad",
+      "authors": [
+        "Homer, 751? BCE-651? BCE",
+        "Butler, Samuel, 1835-1902 [Translator]"
+      ],
+      "rank": 17,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2199.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2199-the-iliad/ebook.epub"
+    },
+    {
+      "slug": "pg-219-heart-of-darkness",
+      "title": "Heart of Darkness",
+      "authors": [
+        "Conrad, Joseph, 1857-1924"
+      ],
+      "rank": 18,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/219.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-219-heart-of-darkness/ebook.epub"
+    },
+    {
+      "slug": "pg-42-the-strange-case-of-dr-jekyll-and-mr-hyde",
+      "title": "The strange case of Dr. Jekyll and Mr. Hyde",
+      "authors": [
+        "Stevenson, Robert Louis, 1850-1894"
+      ],
+      "rank": 19,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/42.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-42-the-strange-case-of-dr-jekyll-and-mr-hyde/ebook.epub"
+    },
+    {
+      "slug": "pg-120-treasure-island",
+      "title": "Treasure Island",
+      "authors": [
+        "Stevenson, Robert Louis, 1850-1894",
+        "Rhead, Louis, 1857-1926 [Illustrator]"
+      ],
+      "rank": 20,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/120.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-120-treasure-island/ebook.epub"
+    },
+    {
+      "slug": "pg-158-emma",
+      "title": "Emma",
+      "authors": [
+        "Austen, Jane, 1775-1817"
+      ],
+      "rank": 21,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/158.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-158-emma/ebook.epub"
+    },
+    {
+      "slug": "pg-161-sense-and-sensibility",
+      "title": "Sense and Sensibility",
+      "authors": [
+        "Austen, Jane, 1775-1817"
+      ],
+      "rank": 22,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/161.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-161-sense-and-sensibility/ebook.epub"
+    },
+    {
+      "slug": "pg-768-wuthering-heights",
+      "title": "Wuthering Heights",
+      "authors": [
+        "Bront\u00eb, Emily, 1818-1848"
+      ],
+      "rank": 23,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/768.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-768-wuthering-heights/ebook.epub"
+    },
+    {
+      "slug": "pg-1400-great-expectations",
+      "title": "Great Expectations",
+      "authors": [
+        "Dickens, Charles, 1812-1870"
+      ],
+      "rank": 24,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1400.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1400-great-expectations/ebook.epub"
+    },
+    {
+      "slug": "pg-33-the-scarlet-letter",
+      "title": "The Scarlet Letter",
+      "authors": [
+        "Hawthorne, Nathaniel, 1804-1864"
+      ],
+      "rank": 25,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/33.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-33-the-scarlet-letter/ebook.epub"
+    },
+    {
+      "slug": "pg-135-les-mis-rables",
+      "title": "Les Mis\u00e9rables",
+      "authors": [
+        "Hugo, Victor, 1802-1885",
+        "Hapgood, Isabel Florence, 1850-1928 [Translator]"
+      ],
+      "rank": 26,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/135.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-135-les-mis-rables/ebook.epub"
+    },
+    {
+      "slug": "pg-74-the-adventures-of-tom-sawyer-complete",
+      "title": "The Adventures of Tom Sawyer, Complete",
+      "authors": [
+        "Twain, Mark, 1835-1910"
+      ],
+      "rank": 27,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/74.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-74-the-adventures-of-tom-sawyer-complete/ebook.epub"
+    },
+    {
+      "slug": "pg-76-adventures-of-huckleberry-finn",
+      "title": "Adventures of Huckleberry Finn",
+      "authors": [
+        "Twain, Mark, 1835-1910",
+        "Kemble, E. W. (Edward Windsor), 1861-1933 [Illustrator]"
+      ],
+      "rank": 28,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/76.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-76-adventures-of-huckleberry-finn/ebook.epub"
+    },
+    {
+      "slug": "pg-1399-anna-karenina",
+      "title": "Anna Karenina",
+      "authors": [
+        "Tolstoy, Leo, graf, 1828-1910",
+        "Garnett, Constance, 1861-1946 [Translator]"
+      ],
+      "rank": 29,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1399.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1399-anna-karenina/ebook.epub"
+    },
+    {
+      "slug": "pg-2600-war-and-peace",
+      "title": "War and Peace",
+      "authors": [
+        "Tolstoy, Leo, graf, 1828-1910",
+        "Maude, Aylmer, 1858-1938 [Translator]",
+        "Maude, Louise, 1855-1939 [Translator]"
+      ],
+      "rank": 30,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2600.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2600-war-and-peace/ebook.epub"
+    },
+    {
+      "slug": "pg-1232-the-prince",
+      "title": "The Prince",
+      "authors": [
+        "Machiavelli, Niccol\u00f2, 1469-1527",
+        "Marriott, W. K. (William Kenaz), -1927 [Translator]"
+      ],
+      "rank": 31,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1232.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1232-the-prince/ebook.epub"
+    },
+    {
+      "slug": "pg-150-the-republic",
+      "title": "The Republic",
+      "authors": [
+        "Plato, 428? BCE-348? BCE",
+        "Jowett, Benjamin, 1817-1893 [Translator]"
+      ],
+      "rank": 32,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/150.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-150-the-republic/ebook.epub"
+    },
+    {
+      "slug": "pg-2680-meditations",
+      "title": "Meditations",
+      "authors": [
+        "Marcus Aurelius, Emperor of Rome, 121-180"
+      ],
+      "rank": 33,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2680.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2680-meditations/ebook.epub"
+    },
+    {
+      "slug": "pg-132-the-art-of-war",
+      "title": "The Art of War",
+      "authors": [
+        "Sunzi, active 6th century B.C.",
+        "Giles, Lionel, 1875-1958 [Translator]"
+      ],
+      "rank": 34,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/132.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-132-the-art-of-war/ebook.epub"
+    },
+    {
+      "slug": "pg-35-the-time-machine",
+      "title": "The Time Machine",
+      "authors": [
+        "Wells, H. G. (Herbert George), 1866-1946"
+      ],
+      "rank": 35,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/35.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-35-the-time-machine/ebook.epub"
+    },
+    {
+      "slug": "pg-36-the-war-of-the-worlds",
+      "title": "The war of the worlds",
+      "authors": [
+        "Wells, H. G. (Herbert George), 1866-1946"
+      ],
+      "rank": 36,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/36.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-36-the-war-of-the-worlds/ebook.epub"
+    },
+    {
+      "slug": "pg-5230-the-invisible-man-a-grotesque-romance",
+      "title": "The Invisible Man: A Grotesque Romance",
+      "authors": [
+        "Wells, H. G. (Herbert George), 1866-1946"
+      ],
+      "rank": 37,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/5230.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-5230-the-invisible-man-a-grotesque-romance/ebook.epub"
+    },
+    {
+      "slug": "pg-164-twenty-thousand-leagues-under-the-sea",
+      "title": "Twenty Thousand Leagues under the Sea",
+      "authors": [
+        "Verne, Jules, 1828-1905"
+      ],
+      "rank": 38,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/164.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-164-twenty-thousand-leagues-under-the-sea/ebook.epub"
+    },
+    {
+      "slug": "pg-18857-a-journey-to-the-centre-of-the-earth",
+      "title": "A Journey to the Centre of the Earth",
+      "authors": [
+        "Verne, Jules, 1828-1905"
+      ],
+      "rank": 39,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/18857.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-18857-a-journey-to-the-centre-of-the-earth/ebook.epub"
+    },
+    {
+      "slug": "pg-103-around-the-world-in-eighty-days",
+      "title": "Around the World in Eighty Days",
+      "authors": [
+        "Verne, Jules, 1828-1905",
+        "Towle, George M. (George Makepeace), 1841-1893 [Translator]"
+      ],
+      "rank": 40,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/103.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-103-around-the-world-in-eighty-days/ebook.epub"
+    },
+    {
+      "slug": "pg-215-the-call-of-the-wild",
+      "title": "The call of the wild",
+      "authors": [
+        "London, Jack, 1876-1916"
+      ],
+      "rank": 41,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/215.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-215-the-call-of-the-wild/ebook.epub"
+    },
+    {
+      "slug": "pg-910-white-fang",
+      "title": "White Fang",
+      "authors": [
+        "London, Jack, 1876-1916"
+      ],
+      "rank": 42,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/910.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-910-white-fang/ebook.epub"
+    },
+    {
+      "slug": "pg-236-the-jungle-book",
+      "title": "The Jungle Book",
+      "authors": [
+        "Kipling, Rudyard, 1865-1936"
+      ],
+      "rank": 43,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/236.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-236-the-jungle-book/ebook.epub"
+    },
+    {
+      "slug": "pg-2226-kim",
+      "title": "Kim",
+      "authors": [
+        "Kipling, Rudyard, 1865-1936"
+      ],
+      "rank": 44,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2226.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2226-kim/ebook.epub"
+    },
+    {
+      "slug": "pg-55-the-wonderful-wizard-of-oz",
+      "title": "The Wonderful Wizard of Oz",
+      "authors": [
+        "Baum, L. Frank (Lyman Frank), 1856-1919"
+      ],
+      "rank": 45,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/55.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-55-the-wonderful-wizard-of-oz/ebook.epub"
+    },
+    {
+      "slug": "pg-16-peter-pan",
+      "title": "Peter Pan",
+      "authors": [
+        "Barrie, J. M. (James Matthew), 1860-1937"
+      ],
+      "rank": 46,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/16.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-16-peter-pan/ebook.epub"
+    },
+    {
+      "slug": "pg-514-little-women",
+      "title": "Little Women",
+      "authors": [
+        "Alcott, Louisa May, 1832-1888"
+      ],
+      "rank": 47,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/514.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-514-little-women/ebook.epub"
+    },
+    {
+      "slug": "pg-45-anne-of-green-gables",
+      "title": "Anne of Green Gables",
+      "authors": [
+        "Montgomery, L. M. (Lucy Maud), 1874-1942"
+      ],
+      "rank": 48,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/45.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-45-anne-of-green-gables/ebook.epub"
+    },
+    {
+      "slug": "pg-67979-the-blue-castle-a-novel",
+      "title": "The Blue Castle: a novel",
+      "authors": [
+        "Montgomery, L. M. (Lucy Maud), 1874-1942"
+      ],
+      "rank": 49,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/67979.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-67979-the-blue-castle-a-novel/ebook.epub"
+    },
+    {
+      "slug": "pg-2641-a-room-with-a-view",
+      "title": "A Room with a View",
+      "authors": [
+        "Forster, E. M. (Edward Morgan), 1879-1970"
+      ],
+      "rank": 50,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2641.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2641-a-room-with-a-view/ebook.epub"
+    },
+    {
+      "slug": "pg-844-the-importance-of-being-earnest-a-trivial-comedy-for-serious-people",
+      "title": "The Importance of Being Earnest: A Trivial Comedy for Serious People",
+      "authors": [
+        "Wilde, Oscar, 1854-1900"
+      ],
+      "rank": 51,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/844.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-844-the-importance-of-being-earnest-a-trivial-comedy-for-serious-people/ebook.epub"
+    },
+    {
+      "slug": "pg-14522-the-canterville-ghost",
+      "title": "The Canterville Ghost",
+      "authors": [
+        "Wilde, Oscar, 1854-1900",
+        "Goldsmith, Wallace, 1873-1945 [Illustrator]"
+      ],
+      "rank": 52,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/14522.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-14522-the-canterville-ghost/ebook.epub"
+    },
+    {
+      "slug": "pg-209-the-turn-of-the-screw",
+      "title": "The Turn of the Screw",
+      "authors": [
+        "James, Henry, 1843-1916"
+      ],
+      "rank": 53,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/209.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-209-the-turn-of-the-screw/ebook.epub"
+    },
+    {
+      "slug": "pg-541-the-age-of-innocence",
+      "title": "The Age of Innocence",
+      "authors": [
+        "Wharton, Edith, 1862-1937"
+      ],
+      "rank": 54,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/541.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-541-the-age-of-innocence/ebook.epub"
+    },
+    {
+      "slug": "pg-160-the-awakening-and-selected-short-stories",
+      "title": "The Awakening, and Selected Short Stories",
+      "authors": [
+        "Chopin, Kate, 1850-1904"
+      ],
+      "rank": 55,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/160.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-160-the-awakening-and-selected-short-stories/ebook.epub"
+    },
+    {
+      "slug": "pg-1952-the-yellow-wallpaper",
+      "title": "The Yellow Wallpaper",
+      "authors": [
+        "Gilman, Charlotte Perkins, 1860-1935"
+      ],
+      "rank": 56,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1952.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1952-the-yellow-wallpaper/ebook.epub"
+    },
+    {
+      "slug": "pg-4276-north-and-south",
+      "title": "North and South",
+      "authors": [
+        "Gaskell, Elizabeth Cleghorn, 1810-1865"
+      ],
+      "rank": 57,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/4276.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-4276-north-and-south/ebook.epub"
+    },
+    {
+      "slug": "pg-394-cranford",
+      "title": "Cranford",
+      "authors": [
+        "Gaskell, Elizabeth Cleghorn, 1810-1865",
+        "Brock, C. E. (Charles Edmund), 1870-1938 [Illustrator]"
+      ],
+      "rank": 58,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/394.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-394-cranford/ebook.epub"
+    },
+    {
+      "slug": "pg-105-persuasion",
+      "title": "Persuasion",
+      "authors": [
+        "Austen, Jane, 1775-1817"
+      ],
+      "rank": 59,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/105.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-105-persuasion/ebook.epub"
+    },
+    {
+      "slug": "pg-141-mansfield-park",
+      "title": "Mansfield Park",
+      "authors": [
+        "Austen, Jane, 1775-1817"
+      ],
+      "rank": 60,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/141.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-141-mansfield-park/ebook.epub"
+    },
+    {
+      "slug": "pg-121-northanger-abbey",
+      "title": "Northanger Abbey",
+      "authors": [
+        "Austen, Jane, 1775-1817"
+      ],
+      "rank": 61,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/121.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-121-northanger-abbey/ebook.epub"
+    },
+    {
+      "slug": "pg-766-david-copperfield",
+      "title": "David Copperfield",
+      "authors": [
+        "Dickens, Charles, 1812-1870"
+      ],
+      "rank": 62,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/766.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-766-david-copperfield/ebook.epub"
+    },
+    {
+      "slug": "pg-730-oliver-twist",
+      "title": "Oliver Twist",
+      "authors": [
+        "Dickens, Charles, 1812-1870"
+      ],
+      "rank": 63,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/730.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-730-oliver-twist/ebook.epub"
+    },
+    {
+      "slug": "pg-1023-bleak-house",
+      "title": "Bleak House",
+      "authors": [
+        "Dickens, Charles, 1812-1870"
+      ],
+      "rank": 64,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1023.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1023-bleak-house/ebook.epub"
+    },
+    {
+      "slug": "pg-46-a-christmas-carol-in-prose-being-a-ghost-story-of-christmas",
+      "title": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
+      "authors": [
+        "Dickens, Charles, 1812-1870",
+        "Leech, John, 1817-1864 [Illustrator]"
+      ],
+      "rank": 65,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/46.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-46-a-christmas-carol-in-prose-being-a-ghost-story-of-christmas/ebook.epub"
+    },
+    {
+      "slug": "pg-580-the-pickwick-papers",
+      "title": "The Pickwick Papers",
+      "authors": [
+        "Dickens, Charles, 1812-1870"
+      ],
+      "rank": 66,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/580.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-580-the-pickwick-papers/ebook.epub"
+    },
+    {
+      "slug": "pg-1257-the-three-musketeers",
+      "title": "The three musketeers",
+      "authors": [
+        "Dumas, Alexandre, 1802-1870",
+        "Maquet, Auguste, 1813-1888"
+      ],
+      "rank": 67,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1257.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1257-the-three-musketeers/ebook.epub"
+    },
+    {
+      "slug": "pg-2759-the-man-in-the-iron-mask",
+      "title": "The Man in the Iron Mask",
+      "authors": [
+        "Dumas, Alexandre, 1802-1870"
+      ],
+      "rank": 68,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2759.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2759-the-man-in-the-iron-mask/ebook.epub"
+    },
+    {
+      "slug": "pg-996-don-quixote",
+      "title": "Don Quixote",
+      "authors": [
+        "Cervantes Saavedra, Miguel de, 1547-1616",
+        "Ormsby, John, 1829-1895 [Translator]"
+      ],
+      "rank": 69,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/996.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-996-don-quixote/ebook.epub"
+    },
+    {
+      "slug": "pg-19942-candide",
+      "title": "Candide",
+      "authors": [
+        "Voltaire, 1694-1778"
+      ],
+      "rank": 70,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/19942.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-19942-candide/ebook.epub"
+    },
+    {
+      "slug": "pg-829-gulliver-s-travels-into-several-remote-nations-of-the-world",
+      "title": "Gulliver's Travels into Several Remote Nations of the World",
+      "authors": [
+        "Swift, Jonathan, 1667-1745"
+      ],
+      "rank": 71,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/829.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-829-gulliver-s-travels-into-several-remote-nations-of-the-world/ebook.epub"
+    },
+    {
+      "slug": "pg-521-the-life-and-adventures-of-robinson-crusoe",
+      "title": "The Life and Adventures of Robinson Crusoe",
+      "authors": [
+        "Defoe, Daniel, 1661?-1731"
+      ],
+      "rank": 72,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/521.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-521-the-life-and-adventures-of-robinson-crusoe/ebook.epub"
+    },
+    {
+      "slug": "pg-3836-swiss-family-robinson",
+      "title": "Swiss Family Robinson",
+      "authors": [
+        "Wyss, Johann David, 1743-1818"
+      ],
+      "rank": 73,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/3836.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-3836-swiss-family-robinson/ebook.epub"
+    },
+    {
+      "slug": "pg-175-the-phantom-of-the-opera",
+      "title": "The Phantom of the Opera",
+      "authors": [
+        "Leroux, Gaston, 1868-1927"
+      ],
+      "rank": 74,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/175.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-175-the-phantom-of-the-opera/ebook.epub"
+    },
+    {
+      "slug": "pg-2852-the-hound-of-the-baskervilles",
+      "title": "The Hound of the Baskervilles",
+      "authors": [
+        "Doyle, Arthur Conan, 1859-1930"
+      ],
+      "rank": 75,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2852.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2852-the-hound-of-the-baskervilles/ebook.epub"
+    },
+    {
+      "slug": "pg-244-a-study-in-scarlet",
+      "title": "A Study in Scarlet",
+      "authors": [
+        "Doyle, Arthur Conan, 1859-1930"
+      ],
+      "rank": 76,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/244.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-244-a-study-in-scarlet/ebook.epub"
+    },
+    {
+      "slug": "pg-2097-the-sign-of-the-four",
+      "title": "The Sign of the Four",
+      "authors": [
+        "Doyle, Arthur Conan, 1859-1930"
+      ],
+      "rank": 77,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2097.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2097-the-sign-of-the-four/ebook.epub"
+    },
+    {
+      "slug": "pg-108-the-return-of-sherlock-holmes",
+      "title": "The Return of Sherlock Holmes",
+      "authors": [
+        "Doyle, Arthur Conan, 1859-1930"
+      ],
+      "rank": 78,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/108.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-108-the-return-of-sherlock-holmes/ebook.epub"
+    },
+    {
+      "slug": "pg-834-the-memoirs-of-sherlock-holmes",
+      "title": "The Memoirs of Sherlock Holmes",
+      "authors": [
+        "Doyle, Arthur Conan, 1859-1930"
+      ],
+      "rank": 79,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/834.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-834-the-memoirs-of-sherlock-holmes/ebook.epub"
+    },
+    {
+      "slug": "pg-3289-the-valley-of-fear",
+      "title": "The Valley of Fear",
+      "authors": [
+        "Doyle, Arthur Conan, 1859-1930"
+      ],
+      "rank": 80,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/3289.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-3289-the-valley-of-fear/ebook.epub"
+    },
+    {
+      "slug": "pg-60-the-scarlet-pimpernel",
+      "title": "The Scarlet Pimpernel",
+      "authors": [
+        "Orczy, Emmuska Orczy, Baroness, 1865-1947"
+      ],
+      "rank": 81,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/60.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-60-the-scarlet-pimpernel/ebook.epub"
+    },
+    {
+      "slug": "pg-155-the-moonstone",
+      "title": "The Moonstone",
+      "authors": [
+        "Collins, Wilkie, 1824-1889"
+      ],
+      "rank": 82,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/155.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-155-the-moonstone/ebook.epub"
+    },
+    {
+      "slug": "pg-583-the-woman-in-white",
+      "title": "The Woman in White",
+      "authors": [
+        "Collins, Wilkie, 1824-1889"
+      ],
+      "rank": 83,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/583.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-583-the-woman-in-white/ebook.epub"
+    },
+    {
+      "slug": "pg-77-the-house-of-the-seven-gables",
+      "title": "The House of the Seven Gables",
+      "authors": [
+        "Hawthorne, Nathaniel, 1804-1864"
+      ],
+      "rank": 84,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/77.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-77-the-house-of-the-seven-gables/ebook.epub"
+    },
+    {
+      "slug": "pg-940-the-last-of-the-mohicans-a-narrative-of-1757",
+      "title": "The Last of the Mohicans; A narrative of 1757",
+      "authors": [
+        "Cooper, James Fenimore, 1789-1851"
+      ],
+      "rank": 85,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/940.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-940-the-last-of-the-mohicans-a-narrative-of-1757/ebook.epub"
+    },
+    {
+      "slug": "pg-2145-ben-hur-a-tale-of-the-christ",
+      "title": "Ben-Hur: A tale of the Christ",
+      "authors": [
+        "Wallace, Lew, 1827-1905"
+      ],
+      "rank": 86,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2145.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2145-ben-hur-a-tale-of-the-christ/ebook.epub"
+    },
+    {
+      "slug": "pg-73-the-red-badge-of-courage-an-episode-of-the-american-civil-war",
+      "title": "The Red Badge of Courage: An Episode of the American Civil War",
+      "authors": [
+        "Crane, Stephen, 1871-1900"
+      ],
+      "rank": 87,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/73.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-73-the-red-badge-of-courage-an-episode-of-the-american-civil-war/ebook.epub"
+    },
+    {
+      "slug": "pg-1074-the-sea-wolf",
+      "title": "The Sea-Wolf",
+      "authors": [
+        "London, Jack, 1876-1916"
+      ],
+      "rank": 88,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1074.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1074-the-sea-wolf/ebook.epub"
+    },
+    {
+      "slug": "pg-1837-the-prince-and-the-pauper",
+      "title": "The Prince and the Pauper",
+      "authors": [
+        "Twain, Mark, 1835-1910"
+      ],
+      "rank": 89,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1837.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1837-the-prince-and-the-pauper/ebook.epub"
+    },
+    {
+      "slug": "pg-86-a-connecticut-yankee-in-king-arthur-s-court",
+      "title": "A Connecticut Yankee in King Arthur's Court",
+      "authors": [
+        "Twain, Mark, 1835-1910"
+      ],
+      "rank": 90,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/86.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-86-a-connecticut-yankee-in-king-arthur-s-court/ebook.epub"
+    },
+    {
+      "slug": "pg-3176-the-innocents-abroad",
+      "title": "The Innocents Abroad",
+      "authors": [
+        "Twain, Mark, 1835-1910"
+      ],
+      "rank": 91,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/3176.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-3176-the-innocents-abroad/ebook.epub"
+    },
+    {
+      "slug": "pg-421-kidnapped",
+      "title": "Kidnapped",
+      "authors": [
+        "Stevenson, Robert Louis, 1850-1894"
+      ],
+      "rank": 92,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/421.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-421-kidnapped/ebook.epub"
+    },
+    {
+      "slug": "pg-2186-captains-courageous-a-story-of-the-grand-banks",
+      "title": "\"Captains Courageous\": A Story of the Grand Banks",
+      "authors": [
+        "Kipling, Rudyard, 1865-1936"
+      ],
+      "rank": 93,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2186.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2186-captains-courageous-a-story-of-the-grand-banks/ebook.epub"
+    },
+    {
+      "slug": "pg-78-tarzan-of-the-apes",
+      "title": "Tarzan of the Apes",
+      "authors": [
+        "Burroughs, Edgar Rice, 1875-1950"
+      ],
+      "rank": 94,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/78.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-78-tarzan-of-the-apes/ebook.epub"
+    },
+    {
+      "slug": "pg-139-the-lost-world",
+      "title": "The Lost World",
+      "authors": [
+        "Doyle, Arthur Conan, 1859-1930"
+      ],
+      "rank": 95,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/139.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-139-the-lost-world/ebook.epub"
+    },
+    {
+      "slug": "pg-159-the-island-of-doctor-moreau",
+      "title": "The island of Doctor Moreau",
+      "authors": [
+        "Wells, H. G. (Herbert George), 1866-1946"
+      ],
+      "rank": 96,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/159.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-159-the-island-of-doctor-moreau/ebook.epub"
+    },
+    {
+      "slug": "pg-1268-the-mysterious-island",
+      "title": "The Mysterious Island",
+      "authors": [
+        "Verne, Jules, 1828-1905",
+        "Kingston, Agnes Kinloch, 1823-1913 [Translator]"
+      ],
+      "rank": 97,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1268.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1268-the-mysterious-island/ebook.epub"
+    },
+    {
+      "slug": "pg-83-from-the-earth-to-the-moon-and-round-the-moon",
+      "title": "From the Earth to the moon; and, round the moon",
+      "authors": [
+        "Verne, Jules, 1828-1905"
+      ],
+      "rank": 98,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/83.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-83-from-the-earth-to-the-moon-and-round-the-moon/ebook.epub"
+    },
+    {
+      "slug": "pg-965-the-black-tulip",
+      "title": "The black tulip",
+      "authors": [
+        "Dumas, Alexandre, 1802-1870",
+        "Maquet, Auguste, 1813-1888"
+      ],
+      "rank": 99,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/965.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-965-the-black-tulip/ebook.epub"
+    },
+    {
+      "slug": "pg-82-ivanhoe-a-romance",
+      "title": "Ivanhoe: A Romance",
+      "authors": [
+        "Scott, Walter, 1771-1832"
+      ],
+      "rank": 100,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/82.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-82-ivanhoe-a-romance/ebook.epub"
+    },
+    {
+      "slug": "pg-2383-the-canterbury-tales-and-other-poems",
+      "title": "The Canterbury Tales, and Other Poems",
+      "authors": [
+        "Chaucer, Geoffrey, 1343?-1400",
+        "Purves, David Laing, 1838-1873 [Editor]"
+      ],
+      "rank": 101,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2383.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2383-the-canterbury-tales-and-other-poems/ebook.epub"
+    },
+    {
+      "slug": "pg-20-paradise-lost",
+      "title": "Paradise Lost",
+      "authors": [
+        "Milton, John, 1608-1674"
+      ],
+      "rank": 102,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/20.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-20-paradise-lost/ebook.epub"
+    },
+    {
+      "slug": "pg-981-beowulf",
+      "title": "Beowulf",
+      "authors": [
+        "Gummere, Francis Barton, 1855-1919 [Translator]"
+      ],
+      "rank": 103,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/981.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-981-beowulf/ebook.epub"
+    },
+    {
+      "slug": "pg-3023-faust-part-1",
+      "title": "Faust \u2014 Part 1",
+      "authors": [
+        "Goethe, Johann Wolfgang von, 1749-1832"
+      ],
+      "rank": 104,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/3023.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-3023-faust-part-1/ebook.epub"
+    },
+    {
+      "slug": "pg-1001-divine-comedy-longfellow-s-translation-hell",
+      "title": "Divine Comedy, Longfellow's Translation, Hell",
+      "authors": [
+        "Dante Alighieri, 1265-1321",
+        "Longfellow, Henry Wadsworth, 1807-1882 [Translator]"
+      ],
+      "rank": 105,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1001.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1001-divine-comedy-longfellow-s-translation-hell/ebook.epub"
+    },
+    {
+      "slug": "pg-1002-divine-comedy-longfellow-s-translation-purgatory",
+      "title": "Divine Comedy, Longfellow's Translation, Purgatory",
+      "authors": [
+        "Dante Alighieri, 1265-1321",
+        "Longfellow, Henry Wadsworth, 1807-1882 [Translator]"
+      ],
+      "rank": 106,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1002.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1002-divine-comedy-longfellow-s-translation-purgatory/ebook.epub"
+    },
+    {
+      "slug": "pg-1003-divine-comedy-longfellow-s-translation-paradise",
+      "title": "Divine Comedy, Longfellow's Translation, Paradise",
+      "authors": [
+        "Dante Alighieri, 1265-1321",
+        "Longfellow, Henry Wadsworth, 1807-1882 [Translator]"
+      ],
+      "rank": 107,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1003.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1003-divine-comedy-longfellow-s-translation-paradise/ebook.epub"
+    },
+    {
+      "slug": "pg-3726-the-decameron-volume-i",
+      "title": "The Decameron, Volume I",
+      "authors": [
+        "Boccaccio, Giovanni, 1313-1375",
+        "Rigg, J. M. (James Macmullen), 1855-1926 [Translator]"
+      ],
+      "rank": 108,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/3726.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-3726-the-decameron-volume-i/ebook.epub"
+    },
+    {
+      "slug": "pg-3296-the-confessions-of-st-augustine",
+      "title": "The Confessions of St. Augustine",
+      "authors": [
+        "Augustine, of Hippo, Saint, 354-430",
+        "Pusey, E. B. (Edward Bouverie), 1800-1882 [Translator]"
+      ],
+      "rank": 109,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/3296.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-3296-the-confessions-of-st-augustine/ebook.epub"
+    },
+    {
+      "slug": "pg-45304-the-city-of-god-volume-i",
+      "title": "The City of God, Volume I",
+      "authors": [
+        "Augustine, of Hippo, Saint, 354-430",
+        "Dods, Marcus, 1834-1909 [Editor]"
+      ],
+      "rank": 110,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/45304.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-45304-the-city-of-god-volume-i/ebook.epub"
+    },
+    {
+      "slug": "pg-1998-thus-spake-zarathustra-a-book-for-all-and-none",
+      "title": "Thus Spake Zarathustra: A Book for All and None",
+      "authors": [
+        "Nietzsche, Friedrich Wilhelm, 1844-1900",
+        "Common, Thomas, 1850-1919 [Translator]"
+      ],
+      "rank": 111,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1998.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1998-thus-spake-zarathustra-a-book-for-all-and-none/ebook.epub"
+    },
+    {
+      "slug": "pg-4363-beyond-good-and-evil",
+      "title": "Beyond Good and Evil",
+      "authors": [
+        "Nietzsche, Friedrich Wilhelm, 1844-1900",
+        "Zimmern, Helen, 1846-1934 [Translator]"
+      ],
+      "rank": 112,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/4363.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-4363-beyond-good-and-evil/ebook.epub"
+    },
+    {
+      "slug": "pg-205-walden-and-on-the-duty-of-civil-disobedience",
+      "title": "Walden, and On The Duty Of Civil Disobedience",
+      "authors": [
+        "Thoreau, Henry David, 1817-1862"
+      ],
+      "rank": 113,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/205.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-205-walden-and-on-the-duty-of-civil-disobedience/ebook.epub"
+    },
+    {
+      "slug": "pg-71-on-the-duty-of-civil-disobedience",
+      "title": "On the Duty of Civil Disobedience",
+      "authors": [
+        "Thoreau, Henry David, 1817-1862"
+      ],
+      "rank": 114,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/71.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-71-on-the-duty-of-civil-disobedience/ebook.epub"
+    },
+    {
+      "slug": "pg-2944-essays-first-series",
+      "title": "Essays \u2014 First Series",
+      "authors": [
+        "Emerson, Ralph Waldo, 1803-1882"
+      ],
+      "rank": 115,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2944.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2944-essays-first-series/ebook.epub"
+    },
+    {
+      "slug": "pg-1322-leaves-of-grass",
+      "title": "Leaves of Grass",
+      "authors": [
+        "Whitman, Walt, 1819-1892"
+      ],
+      "rank": 116,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1322.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1322-leaves-of-grass/ebook.epub"
+    },
+    {
+      "slug": "pg-408-the-souls-of-black-folk",
+      "title": "The Souls of Black Folk",
+      "authors": [
+        "Du Bois, W. E. B. (William Edward Burghardt), 1868-1963"
+      ],
+      "rank": 117,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/408.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-408-the-souls-of-black-folk/ebook.epub"
+    },
+    {
+      "slug": "pg-23-narrative-of-the-life-of-frederick-douglass-an-american-slave",
+      "title": "Narrative of the Life of Frederick Douglass, an American Slave",
+      "authors": [
+        "Douglass, Frederick, 1818-1895"
+      ],
+      "rank": 118,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/23.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-23-narrative-of-the-life-of-frederick-douglass-an-american-slave/ebook.epub"
+    },
+    {
+      "slug": "pg-2376-up-from-slavery-an-autobiography",
+      "title": "Up from Slavery: An Autobiography",
+      "authors": [
+        "Washington, Booker T., 1856-1915"
+      ],
+      "rank": 119,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2376.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2376-up-from-slavery-an-autobiography/ebook.epub"
+    },
+    {
+      "slug": "pg-147-common-sense",
+      "title": "Common Sense",
+      "authors": [
+        "Paine, Thomas, 1737-1809"
+      ],
+      "rank": 120,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/147.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-147-common-sense/ebook.epub"
+    },
+    {
+      "slug": "pg-18-the-federalist-papers",
+      "title": "The Federalist Papers",
+      "authors": [
+        "Hamilton, Alexander, 1757-1804",
+        "Jay, John, 1745-1829",
+        "Madison, James, 1751-1836"
+      ],
+      "rank": 121,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/18.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-18-the-federalist-papers/ebook.epub"
+    },
+    {
+      "slug": "pg-815-democracy-in-america-volume-1",
+      "title": "Democracy in America \u2014 Volume 1",
+      "authors": [
+        "Tocqueville, Alexis de, 1805-1859",
+        "Reeve, Henry, 1813-1895 [Translator]"
+      ],
+      "rank": 122,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/815.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-815-democracy-in-america-volume-1/ebook.epub"
+    },
+    {
+      "slug": "pg-34901-on-liberty",
+      "title": "On Liberty",
+      "authors": [
+        "Mill, John Stuart, 1806-1873"
+      ],
+      "rank": 123,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/34901.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-34901-on-liberty/ebook.epub"
+    },
+    {
+      "slug": "pg-61-the-communist-manifesto",
+      "title": "The Communist Manifesto",
+      "authors": [
+        "Marx, Karl, 1818-1883",
+        "Engels, Friedrich, 1820-1895"
+      ],
+      "rank": 124,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/61.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-61-the-communist-manifesto/ebook.epub"
+    },
+    {
+      "slug": "pg-3207-leviathan",
+      "title": "Leviathan",
+      "authors": [
+        "Hobbes, Thomas, 1588-1679"
+      ],
+      "rank": 125,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/3207.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-3207-leviathan/ebook.epub"
+    },
+    {
+      "slug": "pg-8492-the-king-in-yellow",
+      "title": "The King in Yellow",
+      "authors": [
+        "Chambers, Robert W. (Robert William), 1865-1933"
+      ],
+      "rank": 126,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/8492.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-8492-the-king-in-yellow/ebook.epub"
+    },
+    {
+      "slug": "pg-10007-carmilla",
+      "title": "Carmilla",
+      "authors": [
+        "Le Fanu, Joseph Sheridan, 1814-1873"
+      ],
+      "rank": 127,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/10007.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-10007-carmilla/ebook.epub"
+    },
+    {
+      "slug": "pg-5164-the-beetle-a-mystery",
+      "title": "The Beetle: A Mystery",
+      "authors": [
+        "Marsh, Richard, 1857-1915"
+      ],
+      "rank": 128,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/5164.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-5164-the-beetle-a-mystery/ebook.epub"
+    },
+    {
+      "slug": "pg-159-the-island-of-doctor-moreau-05b754fb",
+      "title": "The island of Doctor Moreau",
+      "authors": [
+        "Wells, H. G. (Herbert George), 1866-1946"
+      ],
+      "rank": 129,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/159.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-159-the-island-of-doctor-moreau-05b754fb/ebook.epub"
+    },
+    {
+      "slug": "pg-68283-the-call-of-cthulhu",
+      "title": "The call of Cthulhu",
+      "authors": [
+        "Lovecraft, H. P. (Howard Phillips), 1890-1937"
+      ],
+      "rank": 130,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/68283.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-68283-the-call-of-cthulhu/ebook.epub"
+    },
+    {
+      "slug": "pg-70652-at-the-mountains-of-madness",
+      "title": "At the mountains of madness",
+      "authors": [
+        "Lovecraft, H. P. (Howard Phillips), 1890-1937",
+        "Brown, Howard V., 1878-1945 [Illustrator]"
+      ],
+      "rank": 131,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/70652.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-70652-at-the-mountains-of-madness/ebook.epub"
+    },
+    {
+      "slug": "pg-50133-the-dunwich-horror",
+      "title": "The Dunwich horror",
+      "authors": [
+        "Lovecraft, H. P. (Howard Phillips), 1890-1937"
+      ],
+      "rank": 132,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/50133.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-50133-the-dunwich-horror/ebook.epub"
+    },
+    {
+      "slug": "pg-68236-the-colour-out-of-space",
+      "title": "The colour out of space",
+      "authors": [
+        "Lovecraft, H. P. (Howard Phillips), 1890-1937",
+        "Aragon, J. M. de [Illustrator]"
+      ],
+      "rank": 133,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/68236.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-68236-the-colour-out-of-space/ebook.epub"
+    },
+    {
+      "slug": "pg-41-the-legend-of-sleepy-hollow",
+      "title": "The Legend of Sleepy Hollow",
+      "authors": [
+        "Irving, Washington, 1783-1859"
+      ],
+      "rank": 134,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/41.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-41-the-legend-of-sleepy-hollow/ebook.epub"
+    },
+    {
+      "slug": "pg-60976-rip-van-winkle",
+      "title": "Rip Van Winkle",
+      "authors": [
+        "Irving, Washington, 1783-1859",
+        "Rackham, Arthur, 1867-1939 [Illustrator]"
+      ],
+      "rank": 135,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/60976.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-60976-rip-van-winkle/ebook.epub"
+    },
+    {
+      "slug": "pg-289-the-wind-in-the-willows",
+      "title": "The Wind in the Willows",
+      "authors": [
+        "Grahame, Kenneth, 1859-1932"
+      ],
+      "rank": 136,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/289.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-289-the-wind-in-the-willows/ebook.epub"
+    },
+    {
+      "slug": "pg-271-black-beauty",
+      "title": "Black Beauty",
+      "authors": [
+        "Sewell, Anna, 1820-1878"
+      ],
+      "rank": 137,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/271.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-271-black-beauty/ebook.epub"
+    },
+    {
+      "slug": "pg-1448-heidi",
+      "title": "Heidi",
+      "authors": [
+        "Spyri, Johanna, 1827-1901",
+        "Edwards, Marion [Translator]"
+      ],
+      "rank": 138,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1448.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1448-heidi/ebook.epub"
+    },
+    {
+      "slug": "pg-1450-pollyanna",
+      "title": "Pollyanna",
+      "authors": [
+        "Porter, Eleanor H. (Eleanor Hodgman), 1868-1920"
+      ],
+      "rank": 139,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1450.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1450-pollyanna/ebook.epub"
+    },
+    {
+      "slug": "pg-498-rebecca-of-sunnybrook-farm",
+      "title": "Rebecca of Sunnybrook Farm",
+      "authors": [
+        "Wiggin, Kate Douglas Smith, 1856-1923"
+      ],
+      "rank": 140,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/498.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-498-rebecca-of-sunnybrook-farm/ebook.epub"
+    },
+    {
+      "slug": "pg-479-little-lord-fauntleroy",
+      "title": "Little Lord Fauntleroy",
+      "authors": [
+        "Burnett, Frances Hodgson, 1849-1924"
+      ],
+      "rank": 141,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/479.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-479-little-lord-fauntleroy/ebook.epub"
+    },
+    {
+      "slug": "pg-11757-the-velveteen-rabbit",
+      "title": "The Velveteen Rabbit",
+      "authors": [
+        "Bianco, Margery Williams, 1881-1944"
+      ],
+      "rank": 142,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/11757.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-11757-the-velveteen-rabbit/ebook.epub"
+    },
+    {
+      "slug": "pg-2781-just-so-stories",
+      "title": "Just so stories",
+      "authors": [
+        "Kipling, Rudyard, 1865-1936"
+      ],
+      "rank": 143,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2781.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2781-just-so-stories/ebook.epub"
+    },
+    {
+      "slug": "pg-52521-grimm-s-fairy-tales",
+      "title": "Grimm's Fairy Tales",
+      "authors": [
+        "Grimm, Jacob, 1785-1863",
+        "Grimm, Wilhelm, 1786-1859",
+        "Olcott, Frances Jenkins, 1872-1963 [Editor]",
+        "Cramer, Rie, 1887-1977 [Illustrator]"
+      ],
+      "rank": 144,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/52521.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-52521-grimm-s-fairy-tales/ebook.epub"
+    },
+    {
+      "slug": "pg-1597-andersen-s-fairy-tales",
+      "title": "Andersen's Fairy Tales",
+      "authors": [
+        "Andersen, H. C. (Hans Christian), 1805-1875"
+      ],
+      "rank": 145,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1597.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1597-andersen-s-fairy-tales/ebook.epub"
+    },
+    {
+      "slug": "pg-4928-bulfinch-s-mythology",
+      "title": "Bulfinch's Mythology",
+      "authors": [
+        "Bulfinch, Thomas, 1796-1867"
+      ],
+      "rank": 146,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/4928.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-4928-bulfinch-s-mythology/ebook.epub"
+    },
+    {
+      "slug": "pg-22381-myths-and-legends-of-ancient-greece-and-rome",
+      "title": "Myths and Legends of Ancient Greece and Rome",
+      "authors": [
+        "Berens, E. M."
+      ],
+      "rank": 147,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/22381.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-22381-myths-and-legends-of-ancient-greece-and-rome/ebook.epub"
+    },
+    {
+      "slug": "pg-1974-the-poetics-of-aristotle",
+      "title": "The Poetics of Aristotle",
+      "authors": [
+        "Aristotle, 385 BCE-323 BCE",
+        "Butcher, S. H. (Samuel Henry), 1850-1910 [Translator]"
+      ],
+      "rank": 148,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1974.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1974-the-poetics-of-aristotle/ebook.epub"
+    },
+    {
+      "slug": "pg-228-the-aeneid",
+      "title": "The Aeneid",
+      "authors": [
+        "Virgil, 71 BCE-20 BCE",
+        "Dryden, John, 1631-1700 [Translator]"
+      ],
+      "rank": 149,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/228.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-228-the-aeneid/ebook.epub"
+    },
+    {
+      "slug": "pg-21765-the-metamorphoses-of-ovid-books-i-vii",
+      "title": "The Metamorphoses of Ovid, Books I-VII",
+      "authors": [
+        "Ovid, 44 BCE-18?",
+        "Riley, Henry T. (Henry Thomas), 1816-1878 [Translator]"
+      ],
+      "rank": 150,
+      "badge": "Gutenberg Top 150",
+      "badge_style": "heritage-gold",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/21765.epub3.images",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-21765-the-metamorphoses-of-ovid-books-i-vii/ebook.epub"
+    }
+  ]
+}

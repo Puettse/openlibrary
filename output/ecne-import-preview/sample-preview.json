@@ -1,0 +1,1767 @@
+{
+  "summary": {
+    "total_items": 1377,
+    "formats": {
+      "epub": 1001,
+      "pdf": 223,
+      "txt": 1,
+      "djvu": 2,
+      "epub3": 150
+    },
+    "cloud_source_links": 7,
+    "project_gutenberg_top_150_rows": 150,
+    "special_library_marks": {
+      "project_gutenberg_top_150": 150
+    }
+  },
+  "first_30_items": [
+    {
+      "slug": "2-b-r-o-2-b-kurt-vonnegut",
+      "title": "2 B R O 2 B",
+      "authors": [
+        "Kurt Vonnegut"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "local_file",
+        "path": "source://downloads/2-B-R-O-2-B.epub",
+        "size_bytes": 181929
+      },
+      "cover": "covers/standalone-2-b-r-o-2-b.jpeg",
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of 2 B R O 2 B by Kurt Vonnegut, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/2-b-r-o-2-b-kurt-vonnegut/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "2-b-r-o-2-b-kurt-vonnegut-e75ad0cf",
+      "title": "2 B R O 2 B",
+      "authors": [
+        "Kurt Vonnegut"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/2-B-R-O-2-B.epub",
+        "size_bytes": 181929
+      },
+      "cover": "covers/epub-0001.jpeg",
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of 2 B R O 2 B by Kurt Vonnegut, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/2-b-r-o-2-b-kurt-vonnegut-e75ad0cf/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "20-000-leagues-under-the-sea-jules-verne",
+      "title": "20,000 Leagues Under the Sea",
+      "authors": [
+        "Jules Verne"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/20-000-Leagues-Under-The-Sea.epub",
+        "size_bytes": 558138
+      },
+      "cover": "covers/epub-0002.jpeg",
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of 20,000 Leagues Under the Sea by Jules Verne, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/20-000-leagues-under-the-sea-jules-verne/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "the-red-house-mystery-a-a-milne",
+      "title": "The Red House Mystery",
+      "authors": [
+        "A. A. Milne"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-A-Milne_The-Red-House-Mystery.epub",
+        "size_bytes": 329673
+      },
+      "cover": "covers/epub-0003.jpeg",
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of The Red House Mystery by A. A. Milne, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/the-red-house-mystery-a-a-milne/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "winnie-the-pooh-a-a-milne",
+      "title": "Winnie-the-Pooh",
+      "authors": [
+        "A. A. Milne"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-A-Milne_Winnie-The-Pooh.epub",
+        "size_bytes": 234404
+      },
+      "cover": "covers/epub-0004.jpeg",
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of Winnie-the-Pooh by A. A. Milne, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/winnie-the-pooh-a-a-milne/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-bell-s-biography-nathaniel-hawthorne",
+      "title": "A Bell's Biography",
+      "authors": [
+        "Nathaniel Hawthorne"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Bell-S-Biography.epub",
+        "size_bytes": 182295
+      },
+      "cover": "covers/epub-0005.jpeg",
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Bell's Biography by Nathaniel Hawthorne, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-bell-s-biography-nathaniel-hawthorne/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-bid-for-fortune-or-dr-nikola-s-vendetta-guy-newell-boothby",
+      "title": "A Bid for Fortune or Dr Nikola's Vendetta",
+      "authors": [
+        "Guy Newell Boothby"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Bid-For-Fortune-Or-Dr-Nikola-S-Vendetta.epub",
+        "size_bytes": 385220
+      },
+      "cover": "covers/epub-0006.jpeg",
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Bid for Fortune or Dr Nikola's Vendetta by Guy Newell Boothby, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-bid-for-fortune-or-dr-nikola-s-vendetta-guy-newell-boothby/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-bottle-of-old-wine-richard-o-lewis",
+      "title": "A Bottle of Old Wine",
+      "authors": [
+        "Richard O. Lewis"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Bottle-Of-Old-Wine.epub",
+        "size_bytes": 184501
+      },
+      "cover": "covers/epub-0007.jpeg",
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Bottle of Old Wine by Richard O. Lewis, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-bottle-of-old-wine-richard-o-lewis/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-bubble-burst-fred-merrick-white",
+      "title": "A Bubble Burst",
+      "authors": [
+        "Fred Merrick White"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Bubble-Burst.epub",
+        "size_bytes": 190826
+      },
+      "cover": "covers/epub-0008.jpeg",
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Bubble Burst by Fred Merrick White, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-bubble-burst-fred-merrick-white/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-bundle-of-letters-henry-james",
+      "title": "A Bundle of Letters",
+      "authors": [
+        "Henry James"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Bundle-Of-Letters.epub",
+        "size_bytes": 212961
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Bundle of Letters by Henry James, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-bundle-of-letters-henry-james/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-cautionary-tale-richard-kadrey",
+      "title": "A Cautionary Tale",
+      "authors": [
+        "Richard Kadrey"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Cautionary-Tale_Kadrey_-Richard.epub",
+        "size_bytes": 177993
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Cautionary Tale by Richard Kadrey, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-cautionary-tale-richard-kadrey/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-certain-dr-thorndyke-r-austin-freeman",
+      "title": "A Certain Dr Thorndyke",
+      "authors": [
+        "R. Austin Freeman"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Certain-Dr-Thorndyke.epub",
+        "size_bytes": 400140
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Certain Dr Thorndyke by R. Austin Freeman, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-certain-dr-thorndyke-r-austin-freeman/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-changed-man-and-other-tales-thomas-hardy",
+      "title": "A Changed Man and Other Tales",
+      "authors": [
+        "Thomas Hardy"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Changed-Man-And-Other-Tales.epub",
+        "size_bytes": 429253
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Changed Man and Other Tales by Thomas Hardy, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-changed-man-and-other-tales-thomas-hardy/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-child-of-the-jago-arthur-morrison",
+      "title": "A Child of the Jago",
+      "authors": [
+        "Arthur Morrison"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Child-Of-The-Jago.epub",
+        "size_bytes": 352963
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Child of the Jago by Arthur Morrison, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-child-of-the-jago-arthur-morrison/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-child-s-dream-of-a-star-charles-dickens",
+      "title": "A Child's Dream of a Star",
+      "authors": [
+        "Charles Dickens"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Child-S-Dream-Of-A-Star.epub",
+        "size_bytes": 178109
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Child's Dream of a Star by Charles Dickens, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-child-s-dream-of-a-star-charles-dickens/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-choice-of-miracles-james-a-cox",
+      "title": "A Choice of Miracles",
+      "authors": [
+        "James A. Cox"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Choice-Of-Miracles.epub",
+        "size_bytes": 183731
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Choice of Miracles by James A. Cox, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-choice-of-miracles-james-a-cox/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-christmas-carol-charles-dickens",
+      "title": "A Christmas Carol",
+      "authors": [
+        "Charles Dickens"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Christmas-Carol.epub",
+        "size_bytes": 247598
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Christmas Carol by Charles Dickens, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-christmas-carol-charles-dickens/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-christmas-sermon-robert-louis-stevenson",
+      "title": "A Christmas Sermon",
+      "authors": [
+        "Robert Louis Stevenson"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Christmas-Sermon.epub",
+        "size_bytes": 185003
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Christmas Sermon by Robert Louis Stevenson, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-christmas-sermon-robert-louis-stevenson/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-christmas-tree-charles-dickens",
+      "title": "A Christmas Tree",
+      "authors": [
+        "Charles Dickens"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Christmas-Tree.epub",
+        "size_bytes": 192031
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Christmas Tree by Charles Dickens, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-christmas-tree-charles-dickens/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-columbus-of-space-garrett-putman-serviss",
+      "title": "A Columbus of Space",
+      "authors": [
+        "Garrett Putman Serviss"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Columbus-Of-Space.epub",
+        "size_bytes": 356456
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Columbus of Space by Garrett Putman Serviss, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-columbus-of-space-garrett-putman-serviss/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-complete-grammar-of-esperanto-ivy-kellerman",
+      "title": "A Complete Grammar of Esperanto",
+      "authors": [
+        "Ivy Kellerman"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Complete-Grammar-Of-Esperanto.epub",
+        "size_bytes": 451831
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Complete Grammar of Esperanto by Ivy Kellerman, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-complete-grammar-of-esperanto-ivy-kellerman/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-connecticut-yankee-in-king-arthur-s-court-mark-twain",
+      "title": "A Connecticut Yankee in King Arthur's Court",
+      "authors": [
+        "Mark Twain"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/A-Connecticut-Yankee-In-King-Arthur-S-Court.epub",
+        "size_bytes": 489729
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A Connecticut Yankee in King Arthur's Court by Mark Twain, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-connecticut-yankee-in-king-arthur-s-court-mark-twain/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "atlantida-pierre-benoit",
+      "title": "Atlantida",
+      "authors": [
+        "Pierre Benoit"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/Atlantida_Benoit_-Pierre.epub",
+        "size_bytes": 349418
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of Atlantida by Pierre Benoit, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/atlantida-pierre-benoit/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "atom-drive-charles-louis-fontenay",
+      "title": "Atom Drive",
+      "authors": [
+        "Charles Louis Fontenay"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/Atom-Drive.epub",
+        "size_bytes": 191531
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of Atom Drive by Charles Louis Fontenay, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/atom-drive-charles-louis-fontenay/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "atoms-of-empire-charles-john-cutcliffe-wright-hyne",
+      "title": "Atoms of Empire",
+      "authors": [
+        "Charles John Cutcliffe Wright Hyne"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/Atoms-Of-Empire.epub",
+        "size_bytes": 356663
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of Atoms of Empire by Charles John Cutcliffe Wright Hyne, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/atoms-of-empire-charles-john-cutcliffe-wright-hyne/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "attrition-jim-wannamaker",
+      "title": "Attrition",
+      "authors": [
+        "Jim Wannamaker"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/Attrition_Wannamaker_-Jim.epub",
+        "size_bytes": 200370
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of Attrition by Jim Wannamaker, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/attrition-jim-wannamaker/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "the-inferno-august-strindberg",
+      "title": "The Inferno",
+      "authors": [
+        "August Strindberg"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/August-Strindberg_The-Inferno_Claud-Field.epub",
+        "size_bytes": 359305
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of The Inferno by August Strindberg, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/the-inferno-august-strindberg/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "the-red-room-august-strindberg",
+      "title": "The Red Room",
+      "authors": [
+        "August Strindberg"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/August-Strindberg_The-Red-Room_Ellie-Schleussner.epub",
+        "size_bytes": 509472
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of The Red Room by August Strindberg, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/the-red-room-august-strindberg/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "a-general-view-of-positivism-auguste-comte",
+      "title": "A General View of Positivism",
+      "authors": [
+        "Auguste Comte"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/Auguste-Comte_A-General-View-Of-Positivism_J-H-Bridges.epub",
+        "size_bytes": 543504
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of A General View of Positivism by Auguste Comte, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/a-general-view-of-positivism-auguste-comte/ebook.epub",
+      "badges": []
+    },
+    {
+      "slug": "ayesha-henry-rider-haggard",
+      "title": "Ayesha",
+      "authors": [
+        "Henry Rider Haggard"
+      ],
+      "language": "en",
+      "format": "epub",
+      "source": {
+        "type": "zip_entry",
+        "archive": "source://downloads/FE - EPUB.zip",
+        "path": "epub/Ayesha.epub",
+        "size_bytes": 458504
+      },
+      "cover": null,
+      "metadata_status": "generated_and_extracted",
+      "description": "An ECNE Lumora catalog edition of Ayesha by Henry Rider Haggard, prepared for controlled reader access.",
+      "rights_review_status": "needs_review",
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/ayesha-henry-rider-haggard/ebook.epub",
+      "badges": []
+    }
+  ],
+  "project_gutenberg_top_150_first_20": [
+    {
+      "slug": "pg-1342-pride-and-prejudice",
+      "title": "Pride and Prejudice",
+      "authors": [
+        "Austen, Jane, 1775-1817"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 1,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "1342",
+        "book_page": "https://www.gutenberg.org/ebooks/1342",
+        "epub3_images": "https://www.gutenberg.org/ebooks/1342.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/1342.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/1342.txt.utf-8",
+        "release_date": "1998-06-01",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: Pride and Prejudice.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": true,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1342-pride-and-prejudice/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1342.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 1,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 999
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "slug": "pg-15-moby-dick-or-the-whale",
+      "title": "Moby-Dick; or, The Whale",
+      "authors": [
+        "Melville, Herman, 1819-1891"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 2,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "15",
+        "book_page": "https://www.gutenberg.org/ebooks/15",
+        "epub3_images": "https://www.gutenberg.org/ebooks/15.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/15.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/15.txt.utf-8",
+        "release_date": "1991-05-01",
+        "verification_notes": "Catalog title: Moby-Dick; or, The Whale"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: Moby-Dick; or, The Whale.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": false,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-15-moby-dick-or-the-whale/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/15.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 2,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 998
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "slug": "pg-1112-romeo-and-juliet",
+      "title": "Romeo and Juliet",
+      "authors": [
+        "Shakespeare, William, 1564-1616"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 3,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "1112",
+        "book_page": "https://www.gutenberg.org/ebooks/1112",
+        "epub3_images": "https://www.gutenberg.org/ebooks/1112.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/1112.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/1112.txt.utf-8",
+        "release_date": "1997-11-01",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: Romeo and Juliet.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": false,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1112-romeo-and-juliet/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1112.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 3,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 997
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "slug": "pg-2554-crime-and-punishment",
+      "title": "Crime and Punishment",
+      "authors": [
+        "Dostoyevsky, Fyodor, 1821-1881",
+        "Garnett, Constance, 1861-1946 [Translator]"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 4,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "2554",
+        "book_page": "https://www.gutenberg.org/ebooks/2554",
+        "epub3_images": "https://www.gutenberg.org/ebooks/2554.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/2554.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/2554.txt.utf-8",
+        "release_date": "2006-03-28",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: Crime and Punishment.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": false,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2554-crime-and-punishment/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2554.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 4,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 996
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "slug": "pg-11-alice-s-adventures-in-wonderland",
+      "title": "Alice's Adventures in Wonderland",
+      "authors": [
+        "Carroll, Lewis, 1832-1898"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 5,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "11",
+        "book_page": "https://www.gutenberg.org/ebooks/11",
+        "epub3_images": "https://www.gutenberg.org/ebooks/11.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/11.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/11.txt.utf-8",
+        "release_date": "2008-06-27",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: Alice's Adventures in Wonderland.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": false,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-11-alice-s-adventures-in-wonderland/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/11.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 5,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 995
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "slug": "pg-1184-the-count-of-monte-cristo",
+      "title": "The Count of Monte Cristo",
+      "authors": [
+        "Dumas, Alexandre, 1802-1870",
+        "Maquet, Auguste, 1813-1888"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 6,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "1184",
+        "book_page": "https://www.gutenberg.org/ebooks/1184",
+        "epub3_images": "https://www.gutenberg.org/ebooks/1184.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/1184.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/1184.txt.utf-8",
+        "release_date": "1998-01-01",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: The Count of Monte Cristo.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": false,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1184-the-count-of-monte-cristo/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1184.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 6,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 994
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "slug": "pg-84-frankenstein-or-the-modern-prometheus",
+      "title": "Frankenstein; or, the modern prometheus",
+      "authors": [
+        "Shelley, Mary Wollstonecraft, 1797-1851"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 7,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "84",
+        "book_page": "https://www.gutenberg.org/ebooks/84",
+        "epub3_images": "https://www.gutenberg.org/ebooks/84.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/84.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/84.txt.utf-8",
+        "release_date": "1993-10-01",
+        "verification_notes": "Catalog title: Frankenstein; or, the modern prometheus"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: Frankenstein; or, the modern prometheus.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": true,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-84-frankenstein-or-the-modern-prometheus/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/84.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 7,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 993
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "slug": "pg-1661-the-adventures-of-sherlock-holmes",
+      "title": "The Adventures of Sherlock Holmes",
+      "authors": [
+        "Doyle, Arthur Conan, 1859-1930"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 8,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "1661",
+        "book_page": "https://www.gutenberg.org/ebooks/1661",
+        "epub3_images": "https://www.gutenberg.org/ebooks/1661.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/1661.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/1661.txt.utf-8",
+        "release_date": "1999-03-01",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: The Adventures of Sherlock Holmes.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": true,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1661-the-adventures-of-sherlock-holmes/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1661.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 8,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 992
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "slug": "pg-1260-jane-eyre-an-autobiography",
+      "title": "Jane Eyre: An Autobiography",
+      "authors": [
+        "Bront\u00eb, Charlotte, 1816-1855",
+        "Townsend, F. H. (Frederick Henry), 1868-1920 [Illustrator]"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 9,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "1260",
+        "book_page": "https://www.gutenberg.org/ebooks/1260",
+        "epub3_images": "https://www.gutenberg.org/ebooks/1260.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/1260.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/1260.txt.utf-8",
+        "release_date": "1998-03-01",
+        "verification_notes": "Catalog title: Jane Eyre: An Autobiography"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: Jane Eyre: An Autobiography.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": true,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-1260-jane-eyre-an-autobiography/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/1260.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 9,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 991
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "slug": "pg-145-middlemarch",
+      "title": "Middlemarch",
+      "authors": [
+        "Eliot, George, 1819-1880"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 10,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "145",
+        "book_page": "https://www.gutenberg.org/ebooks/145",
+        "epub3_images": "https://www.gutenberg.org/ebooks/145.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/145.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/145.txt.utf-8",
+        "release_date": "1994-07-01",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: Middlemarch.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": true,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-145-middlemarch/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/145.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 10,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 990
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "slug": "pg-345-dracula",
+      "title": "Dracula",
+      "authors": [
+        "Stoker, Bram, 1847-1912"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 11,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "345",
+        "book_page": "https://www.gutenberg.org/ebooks/345",
+        "epub3_images": "https://www.gutenberg.org/ebooks/345.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/345.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/345.txt.utf-8",
+        "release_date": "1995-10-01",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: Dracula.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": true,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-345-dracula/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/345.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 11,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 989
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "slug": "pg-174-the-picture-of-dorian-gray",
+      "title": "The Picture of Dorian Gray",
+      "authors": [
+        "Wilde, Oscar, 1854-1900"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 12,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "174",
+        "book_page": "https://www.gutenberg.org/ebooks/174",
+        "epub3_images": "https://www.gutenberg.org/ebooks/174.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/174.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/174.txt.utf-8",
+        "release_date": "1994-10-01",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: The Picture of Dorian Gray.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": false,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-174-the-picture-of-dorian-gray/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/174.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 12,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 988
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "slug": "pg-64317-the-great-gatsby",
+      "title": "The Great Gatsby",
+      "authors": [
+        "Fitzgerald, F. Scott (Francis Scott), 1896-1940"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 13,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "64317",
+        "book_page": "https://www.gutenberg.org/ebooks/64317",
+        "epub3_images": "https://www.gutenberg.org/ebooks/64317.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/64317.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/64317.txt.utf-8",
+        "release_date": "2021-01-17",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: The Great Gatsby.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": true,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-64317-the-great-gatsby/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/64317.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 13,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 987
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 13
+        }
+      ]
+    },
+    {
+      "slug": "pg-98-a-tale-of-two-cities",
+      "title": "A Tale of Two Cities",
+      "authors": [
+        "Dickens, Charles, 1812-1870"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 14,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "98",
+        "book_page": "https://www.gutenberg.org/ebooks/98",
+        "epub3_images": "https://www.gutenberg.org/ebooks/98.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/98.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/98.txt.utf-8",
+        "release_date": "1994-01-01",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: A Tale of Two Cities.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": true,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-98-a-tale-of-two-cities/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/98.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 14,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 986
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "slug": "pg-113-the-secret-garden",
+      "title": "The Secret Garden",
+      "authors": [
+        "Burnett, Frances Hodgson, 1849-1924"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 15,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "113",
+        "book_page": "https://www.gutenberg.org/ebooks/113",
+        "epub3_images": "https://www.gutenberg.org/ebooks/113.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/113.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/113.txt.utf-8",
+        "release_date": "1994-03-01",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: The Secret Garden.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": false,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-113-the-secret-garden/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/113.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 15,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 985
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "slug": "pg-3160-the-odyssey",
+      "title": "The Odyssey",
+      "authors": [
+        "Homer, 751? BCE-651? BCE",
+        "Pope, Alexander, 1688-1744 [Translator]"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 16,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "3160",
+        "book_page": "https://www.gutenberg.org/ebooks/3160",
+        "epub3_images": "https://www.gutenberg.org/ebooks/3160.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/3160.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/3160.txt.utf-8",
+        "release_date": "2002-04-01",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: The Odyssey.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": false,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-3160-the-odyssey/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/3160.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 16,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 984
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "slug": "pg-2199-the-iliad",
+      "title": "The Iliad",
+      "authors": [
+        "Homer, 751? BCE-651? BCE",
+        "Butler, Samuel, 1835-1902 [Translator]"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 17,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "2199",
+        "book_page": "https://www.gutenberg.org/ebooks/2199",
+        "epub3_images": "https://www.gutenberg.org/ebooks/2199.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/2199.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/2199.txt.utf-8",
+        "release_date": "2000-06-01",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: The Iliad.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": false,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-2199-the-iliad/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/2199.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 17,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 983
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 17
+        }
+      ]
+    },
+    {
+      "slug": "pg-219-heart-of-darkness",
+      "title": "Heart of Darkness",
+      "authors": [
+        "Conrad, Joseph, 1857-1924"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 18,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "219",
+        "book_page": "https://www.gutenberg.org/ebooks/219",
+        "epub3_images": "https://www.gutenberg.org/ebooks/219.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/219.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/219.txt.utf-8",
+        "release_date": "2006-01-09",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: Heart of Darkness.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": false,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-219-heart-of-darkness/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/219.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 18,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 982
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 18
+        }
+      ]
+    },
+    {
+      "slug": "pg-42-the-strange-case-of-dr-jekyll-and-mr-hyde",
+      "title": "The strange case of Dr. Jekyll and Mr. Hyde",
+      "authors": [
+        "Stevenson, Robert Louis, 1850-1894"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 19,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "42",
+        "book_page": "https://www.gutenberg.org/ebooks/42",
+        "epub3_images": "https://www.gutenberg.org/ebooks/42.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/42.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/42.txt.utf-8",
+        "release_date": "1992-10-01",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: The strange case of Dr. Jekyll and Mr. Hyde.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": false,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-42-the-strange-case-of-dr-jekyll-and-mr-hyde/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/42.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 19,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 981
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "slug": "pg-120-treasure-island",
+      "title": "Treasure Island",
+      "authors": [
+        "Stevenson, Robert Louis, 1850-1894",
+        "Rhead, Louis, 1857-1926 [Illustrator]"
+      ],
+      "language": "en",
+      "format": "epub3",
+      "rank": 20,
+      "source": {
+        "type": "project_gutenberg_top_150_csv",
+        "csv": "source://downloads/Project_Gutenberg_Top_150_Download_Table.csv",
+        "pg_ebook_id": "120",
+        "book_page": "https://www.gutenberg.org/ebooks/120",
+        "epub3_images": "https://www.gutenberg.org/ebooks/120.epub3.images",
+        "epub3_no_images": "https://www.gutenberg.org/ebooks/120.epub3.noimages",
+        "plain_text_utf8": "https://www.gutenberg.org/ebooks/120.txt.utf-8",
+        "release_date": "2006-02-26",
+        "verification_notes": "Matched to official catalog by title and author"
+      },
+      "cover": null,
+      "metadata_status": "csv_official_catalog_and_generated",
+      "description": "An ECNE Lumora catalog candidate sourced from the Project Gutenberg Top 150 list: Treasure Island.",
+      "rights_review_status": "public_domain_source_needs_terms_review",
+      "duplicate_title_in_local_sources": false,
+      "hidrive_destination": "/users/ecne76/ECNE-Lumora/titles/pg-120-treasure-island/ebook.epub",
+      "preferred_import_url": "https://www.gutenberg.org/ebooks/120.epub3.images",
+      "library_card_badge": "Gutenberg Top 150",
+      "special_collection": "project-gutenberg-top-150",
+      "collection_tags": [
+        "project-gutenberg-top-150",
+        "public-domain-candidate",
+        "external-pull-candidate"
+      ],
+      "library_marker": {
+        "special": true,
+        "label": "Gutenberg Top 150",
+        "slug": "project-gutenberg-top-150",
+        "style": "heritage-gold",
+        "rank": 20,
+        "display_note": "Project Gutenberg Top 150",
+        "ui_priority": 980
+      },
+      "badges": [
+        {
+          "label": "Gutenberg Top 150",
+          "slug": "project-gutenberg-top-150",
+          "kind": "special_collection",
+          "style": "heritage-gold",
+          "rank": 20
+        }
+      ]
+    }
+  ],
+  "cloud_links": [
+    {
+      "source_pdf": "EbooksMegaBundle.pdf",
+      "page": 1,
+      "kind": "text",
+      "url": "https://drive.google.com/drive/folders/1GnFXq4eh4JQOTXMGvVSFrQNE6FsF3hDv",
+      "host": "drive.google.com"
+    },
+    {
+      "source_pdf": "EbooksMegaBundle.pdf",
+      "page": 1,
+      "kind": "text",
+      "url": "https://drive.google.com/drive/folders/1IrjSX15eC-hB3ob8RrYHLpw2DUTsCpki",
+      "host": "drive.google.com"
+    },
+    {
+      "source_pdf": "EbooksMegaBundle.pdf",
+      "page": 1,
+      "kind": "text",
+      "url": "https://drive.google.com/drive/folders/1wxzAUlhrJCBymlIFXwPOltSNlvkvQaHf?usp=sharing",
+      "host": "drive.google.com"
+    },
+    {
+      "source_pdf": "EbooksMegaBundle.pdf",
+      "page": 1,
+      "kind": "text",
+      "url": "https://pixeldrain.com/u/NTzRGqB6",
+      "host": "pixeldrain.com"
+    },
+    {
+      "source_pdf": "EbooksMegaBundle.pdf",
+      "page": 1,
+      "kind": "text",
+      "url": "https://drive.google.com/drive/folders/1m463sDJ4XXrQlRJBFFBWeUp6KVaBZo3B?usp=sharing",
+      "host": "drive.google.com"
+    },
+    {
+      "source_pdf": "EbooksMegaBundle.pdf",
+      "page": 1,
+      "kind": "text",
+      "url": "https://mega.nz/folder/yvoQTKCL#cHzM6YY3JU3b65OzxecnmA",
+      "host": "mega.nz"
+    },
+    {
+      "source_pdf": "1000_audio.pdf",
+      "page": 1,
+      "kind": "text",
+      "url": "https://drive.google.com/drive/folders/1wJFNSK4pUkxI7mLdZGkDLmPFbAd3lxPf?usp=sharing",
+      "host": "drive.google.com"
+    }
+  ]
+}
